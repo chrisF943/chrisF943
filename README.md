@@ -15,6 +15,7 @@ Nice to meet you! I'm Chris, an enthusiastic builder and analytical thinker with
 ### Some of my projects-
 
 - [HomeWave - a macOS music visualizer that re-themes to your album art](https://github.com/chrisF943/home-wave)
+- [Weather Pipeline - an hourly ETL and ML forecasting pipeline with a live dashboard](https://github.com/chrisF943/weather-pipeline)
 - [Fern - a local password manager](https://github.com/chrisF943/fern-password-manager)
 - [Collecting stock data with Python](https://github.com/chrisF943/Seminar-Project)
 - [Learn Python tips with Gemini](https://github.com/chrisF943/Gemini-Python-Tips)
